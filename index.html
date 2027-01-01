@@ -88,7 +88,12 @@
     .phonetic { color: var(--muted); font-size: 15px; }
     .bar { height: 8px; margin-top: 20px; border-radius: 999px; background: #eaeefb; overflow: hidden; }
     .bar > i { display: block; height: 100%; width: 68%; border-radius: inherit; background: linear-gradient(90deg, var(--brand), var(--mint)); }
-    .stage-foot { margin-top: 10px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; }
+    .stage-foot { margin-top: 10px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; gap: 10px; }
+    .demo-tag {
+      display: block; margin-top: 14px; padding-top: 12px;
+      border-top: 1px dashed var(--line);
+      font-size: 12px; color: #8490a6; text-align: center;
+    }
     .chip {
       position: absolute; padding: 8px 14px; border-radius: 12px; font-size: 13px; font-weight: 700;
       background: #fff; box-shadow: 0 14px 30px -16px rgba(35, 56, 150, 0.45);
@@ -183,11 +188,12 @@
         <span class="chip chip-b">listen · write</span>
         <span class="chip chip-c">✓ 自动判分</span>
         <div class="stage-card">
-          <div class="stage-row"><span>Unit 1 · 单词默写</span><span class="pill">进行中</span></div>
+          <div class="stage-row"><span>Unit 1 · 单词默写</span><span class="pill">界面示意</span></div>
           <div class="word">achieve</div>
           <div class="phonetic">/əˈtʃiːv/ v. 达到；取得</div>
           <div class="bar"><i></i></div>
-          <div class="stage-foot"><span>今日进度 68%</span><span>连续练习 5 天</span></div>
+          <div class="stage-foot"><span>听读 → 默写 → 判分</span><span>示例</span></div>
+          <span class="demo-tag">以上为界面示意，并非真实学习数据</span>
         </div>
       </div>
     </section>
